@@ -1,0 +1,696 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+  background-image: url("./assets/background.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.dropdown select
+{
+    width: 30%;
+    height: 8vh;
+    margin: auto;
+    margin-top: 5rem;  
+    border: 1px solid transparent;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    background-color: rgba(128, 0, 0, 1);
+    color: white;
+
+
+}
+.dropdown
+{
+
+width: 100%;
+display: flex;
+}
+
+.searchInp
+{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+}
+.searchInp input
+{   width: 30%;
+    height: 8vh;
+    margin: auto;
+    margin-top: -3rem;
+    /* margin-top: 3rem;   */
+    border: 1px solid transparent;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    background-color: #38471a;
+    color: white;
+}
+.searchInp input::placeholder
+{
+    color: white;
+}
+.searchBtn
+{
+    width: 100%;
+    margin: auto;
+    margin: 3rem auto;
+    height: auto;
+    display: flex;
+
+}
+.searchBtn button
+{
+    background: #FFA500;
+background: linear-gradient(90deg, rgba(255, 165, 0, 1) 23%, rgba(74, 93, 35, 1) 54%, rgba(128, 0, 0, 1) 100%);
+    width: 15%;
+    height: 7vh;
+    margin: auto;
+    margin-top: 3rem;  
+    border: 1px solid transparent;
+    border-radius: 2rem;
+    font-size: 1.75rem;
+    padding: 0.5rem;
+    color: white;
+}
+
+.Categories
+{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+    flex-wrap: wrap;
+   
+    margin: 5rem;
+    /* background-color: white; */
+    color: black;
+}
+/* .title
+{
+    font-size: 2rem;
+    color: #4A5D23;
+
+} */
+.Categories img
+{
+    width: 30%;
+    /* height: 30vh; */
+}
+.desc
+{
+    font-size: 1.75rem;
+    /* color: white; */
+    width: 40%;
+}
+.recipegrid
+{
+display: grid;
+grid-template-columns: repeat(3,1fr);
+margin: 2rem;
+padding: 2rem;
+
+
+}
+.recipies
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 5px solid white;
+border-radius: 2rem;
+padding: 1rem;
+margin: 2rem;
+}
+
+
+.recipies img
+{
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.recipies img:hover
+{
+    transform: scale(1.25);
+}
+.recipies p{
+    font-size: 1rem;
+    /* padding: 1rem; */
+    color: white;
+    text-align: center;
+}
+.App h1
+{
+    font-size: 4rem;
+    color: black;
+    margin: 4rem;
+    text-align: center;
+}
+.header img 
+{
+  margin-left: 90rem;
+}
+.header .img2
+{
+    margin-left: 90rem;
+   
+}
+
+.App p
+{
+ font-size: 2rem;
+    color: black;
+    margin: 2rem;
+    text-align: center;
+}
+.eachrecipe, .randomRec
+{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     background-color: black; 
+    border: 3px solid maroon;
+    margin-top: 4rem;
+    border-radius: 10rem;
+    margin-top: 3rem;
+    margin: auto;
+}
+.eachrecipe img, .randomRec img, .left img
+{
+    width: 100%;
+    height: 40vh;
+    border: 1px solid transparent;
+    border-radius: 50%;
+   
+}
+
+.eachrecipe p, .randomRec p
+{
+    color: white;
+    font-size: 1.5rem;
+}
+.ing 
+{
+    color: white;
+    font-size: 1.5rem;
+    text-align: left;
+    margin: 1rem;
+    background-color: rgba(255,255,255,0.05);
+    width: 100%;
+    margin-right: 2rem;
+    
+    
+}
+ul
+{
+    list-style: none;
+    text-decoration: none;
+    margin-left: 2rem;
+}
+.ing  h2
+{
+    color: white;
+    font-size: 2rem;
+    margin: 2rem;
+    text-align: left;
+    
+    
+}
+.right p
+{
+    font-size: 2.5rem;
+    text-align: center;
+    
+    
+}
+
+.eachrecipe a, .randomRec a
+{
+
+    color: maroon;
+    font-size: 1.5rem;
+    margin: 2rem;
+}
+.leftright
+{
+    display: flex;
+margin-top: 2rem;
+justify-content: space-around;
+align-items: center;
+gap: 1rem;
+}
+.threeIng
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.threeIng input::placeholder
+{
+    color: black;
+}
+.threeIng input
+{   width: 100%;
+    height: 8vh;
+    margin: auto;
+    margin-top: 5rem;
+    /* margin-top: 3rem;   */
+    border: 1px solid transparent;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    background-color:rgba(255, 165, 0, 1);
+   
+}
+.ingBtn button
+{
+        background: #FFA500;
+background: linear-gradient(90deg, rgba(255, 165, 0, 1) 23%, rgba(74, 93, 35, 1) 54%, rgba(128, 0, 0, 1) 100%);
+    width: 15%;
+    height: 7vh;
+    margin: auto;
+    margin-top: 3rem;  
+    border: 1px solid transparent;
+    border-radius: 2rem;
+    font-size: 1.75rem;
+    padding: 0.5rem;
+    color: white;
+}
+.ingBtn
+{
+    width: 100%;
+    margin: auto;
+    margin: 3rem auto;
+    height: auto;
+    display: flex;
+
+}
+.pauseBtn
+{
+    width: 20%;
+    height: 10vh;
+}
+.timer
+{
+    width: 20%;
+    height: 10vh;
+}
+
+.randomMeal
+{
+    display: flex;
+    flex-direction: column;
+    margin-top: 3rem;
+}
+.randomMeal button
+{
+background: #FFA500;
+background: linear-gradient(90deg, rgba(255, 165, 0, 1) 23%, rgba(74, 93, 35, 1) 54%, rgba(128, 0, 0, 1) 100%);
+    width: 25%;
+    height: 7vh;
+    
+    margin-top: 3rem;  
+    border: 1px solid transparent;
+    border-radius: 1rem;
+    font-size: 1.75rem;
+    padding: 0.5rem;
+    color: white;
+    margin: auto;
+}
+.tim
+{
+    width: 40%;
+    border: 1px solid black;
+    font-size: 8rem;
+    color: black;
+    font-weight: bolder;
+    height: 30vh;
+    text-align: center;
+    margin: auto;
+    padding: 1.5rem;
+    margin-top: 5rem;
+    position: relative;
+     top:100%;
+      
+  background: linear-gradient(270deg, black, red, white, red, black);
+}
+.timeBtn
+{
+    position: absolute;
+    top: 70%;
+    left: 30%;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    margin: auto;
+}
+.timeBtn button
+{
+ width: 60%;
+ margin: auto;
+   background: linear-gradient(135deg, white, maroon, black);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  /* Glow effect */
+  box-shadow: 0 0 10px rgba(128, 0, 0, 0.6);
+ 
+}
+
+.body{
+    width: 30%;
+    height: 20vh;
+}
+.subBtn
+{
+    width: 20%;
+    height: 3vh;
+}
+.recipeForm
+{
+    background-image: url("./assets/formbBckground.jpg");
+   width: 100%;
+   height: 100vh; 
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   border: 1px solid transparent;
+  background-color: rgba(0,0,0,0.6);
+background-blend-mode: darken;
+
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   gap: 5rem;
+  
+}
+
+.title, .imageInp, .categoryInp
+{
+    width: 80%;
+    height: 5vh;
+    border: 1px solid transparent;
+    border-radius: 0.5rem;
+    background-color: olive;
+    font-size: 1.25rem;
+    font-weight: bolder;
+    margin: auto;
+    display: flex;
+   
+    color: white;
+    
+}
+.imageInp
+{
+    background-color: maroon;
+}
+.categoryInp
+{
+    background-color: #38471a;
+}
+.ingredientsInp, .stepsInp
+{
+    width: 80%;
+    height: 15vh;
+    border: 1px solid transparent;
+    border-radius: 0.5rem;
+    background-color: #FFA500;
+    font-size: 1.25rem;
+    font-weight: bolder;
+    margin: auto;
+    display: flex;
+    color: white;
+   
+}
+.title input
+{
+    margin: auto;
+}
+input::placeholder
+{
+    color: white;
+}
+
+.recipeForm h1{
+    font-size: 3rem;
+    text-align: center;
+    margin: 2rem auto;
+    color: yellowgreen;
+}
+.showUserRec
+{
+ 
+    
+   width: 40%;
+   height: auto;
+    
+   background-image: url("./assets/recipeBackground.jpg"); 
+    background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   border: 5px solid transparent; 
+   border-radius: 1rem;
+   filter: brightness(70%);
+   display: flex;
+   flex-direction: column;
+ /* background: linear-gradient(135deg, yellow 0%, olive 50%, maroon 100%);
+  color: white; */
+  border: 1px solid transparent;
+
+}
+.form{
+  
+   max-width: 45%;
+   height: 80vh; 
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   border: 1px solid transparent;
+   border-radius: 1rem;
+   filter: brightness(70%);
+   display: flex;
+   flex-direction: column;
+   border: 3px solid transparent;
+   border-image: linear-gradient(90deg, maroon, #FFA500, olive) 1;
+  
+}
+.formandrecpie
+{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+.subBtn
+{
+     background: linear-gradient(135deg, yellow 0%, olive 50%, maroon 100%);
+  color: white;
+display: flex;
+width: 40%;
+height: 6vh;
+margin-top: 2rem;
+border: 1px solid transparent;
+border-radius: 1rem;
+margin: auto;
+font-size: 1.75rem;
+text-align: center;
+color: white;
+font-weight: bolder;
+justify-content: center;
+align-items: center;
+}
+.showUserRec h1
+{
+    background-color: olive;
+    color: white;
+    font-size: 2rem;
+    text-align: left;
+}
+.showUserRec h2
+{
+background-color: maroon;
+    color: white;
+    font-size: 2rem;
+    text-align: left;
+    margin-left: 2rem;
+}
+.ingreArr
+{
+    background-color: #FFA500;
+     color: white;
+    font-size: 2rem;
+    text-align: left;
+}
+.showUserRec p{
+     color: white;
+    font-size: 2rem;
+   text-align: left;
+   background-color: #38471a;
+}
+.one, .two, .three{
+position: relative;
+}
+.one img, .two img, .three img
+{
+width: 100%;
+height: 70vh;
+filter: brightness(70%);
+
+}
+.text1
+{
+    position: absolute;
+    top: 30%;
+    left:10%;
+    width: 50%;
+}
+.text2
+{width: 50%;
+    position: absolute;
+    top: 20%;
+    left:10%;
+}
+ .text3
+ {
+    position: absolute;
+    top: 20%;
+    left:10%;
+    width: 50%;
+}
+
+ .text1 h3, .text2 h3, .text3 h3
+ {
+    position: absolute;
+    
+    color: #FFA500;
+    font-size: 4rem;
+}
+
+.starContainer {
+  position: relative;
+  display: inline-block;
+  width: 220px;       /* 5 stars × 40-45px */
+  height: 60px;
+  background-color: aliceblue;
+
+  
+}
+
+/* Grey outline stars (always full) */
+.outlineStar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  z-index: 1;
+}
+
+/* Yellow filled stars, clipped to rating width */
+.filledStar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  overflow: hidden;
+  width: 0%; /* this will be controlled inline via React */
+  z-index: 2;
+}
+
+/* Force the SVG icons to always be full size */
+.filledStar svg,
+.outlineStar svg {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;            /* prevents shrinking */
+}
+
+
+/* Transparent buttons for clicks */
+.starButton {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+}
+
+.starButton button {
+  flex: 1;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  height: 100%;
+}
+  
+
+.header{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-left: -90rem;
+}
+.header img
+{
+    width: 5%;
+}
+.header h1
+{
+    color: maroon;
+    font-size: 3rem;
+    font-style: italic;
+}/* GreenChili.css */
+.chili-container {
+  display: flex;
+  justify-content: space-around; /* center horizontally */
+  align-items: flex-end;   /* bottom alignment */
+  height: 200px;           /* space for bounce */
+}
+
+.chili {
+  width: 20%; 
+  
+  margin-left: -100rem;  
+        /* adjust size as you want */
+  animation: jump 1s ease-in-out infinite;
+}
+
+@keyframes jump {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-100px); } /* jump height */
+}
+.jump {
+  width: 30%; 
+  margin-left: 50rem;          /* Adjust image size */
+  animation: jumpUpDown 1s ease-in-out infinite alternate;
+}
+
+@keyframes jumpUpDown {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-250px); } /* jump up */
+  100% { transform: translateY(0); }
+}
+
